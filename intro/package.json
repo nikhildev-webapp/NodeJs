@@ -1,0 +1,11 @@
+{
+  "name": "intro",
+  "version": "1.0.0",
+  "description": "this the the example of node",
+  "main": "intro.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Nikhil",
+  "license": "ISC"
+}
